@@ -251,7 +251,7 @@ console.log(gymTally)
 
 
 /*
-Exercise 14
+Exercise 14------------------------------------------------------------------------------------------
 1. Add a `partyCount` method to `game` that counts the number of Pokémon in your party.
 
 This method should:
@@ -266,7 +266,7 @@ game.partyCount + function() {
 };
 
 /*
-Exercise 15
+Exercise 15-------------------------------------------------------------------------------------------
 1. Now, complete gyms with a difficulty below 8. Reflect on how this is similar to or different from the previous gym exercises.
 (change the value of `complete` in the qualifying objects from false to true).
 Solve Exercise 15 here:
@@ -279,7 +279,7 @@ game.gyms.forEach(gym => {
 
 
 /*
-Exercise 16
+Exercise 16--------------------------------------------------------------------------------------------
 1. Log the entire `game` object to the console. Take a moment to review the changes you've made throughout the exercises.
 Solve Exercise 16 here:
 */
